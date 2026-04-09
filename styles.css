@@ -1,0 +1,314 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width:100%;
+    height: 80vh;
+    background: rgb(253, 230, 240);
+}
+html{
+    overflow: hidden;
+    scroll-behavior: smooth;
+    scroll-padding: 120px;
+}
+.header{
+    width: 100%;
+    height: 80px;
+    background: white;
+    padding: 0px 5%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 0px 10px black;
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    z-index: 100;
+}
+.header i{
+    display: none;
+}
+.header .links{
+    display:flex;
+    align-items: center;
+    justify-content: start;
+    gap:1em;
+}
+.header .links a{
+    
+    text-decoration: none ;
+    color: blue;
+    font-weight:550;
+    font-size: 1rem;
+    position: relative;
+}
+.header .links a span{
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    border-radius: 3px;
+    width: 0;
+    height: 4px;
+    background-color: blue;
+    transition: all ease-in 300ms;
+}
+.header .links a:hover span{
+    width: 100%;
+}
+.hero-section{
+    width:100%;
+    height:100%;
+    padding: 20px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:2em;
+    margin-top: 90px;
+}
+.hero-section .left{
+    width:50%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:start;
+    justify-content:center;
+    gap:2em;
+}
+.hero-section .right{
+    width:50%;
+    height:100%;
+    border:4px solid rgb(253, 230, 240);
+    background: url('picture2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10%;
+}
+.hero-section .left .slogan-text{
+    padding:10px 20px;
+    border: 2px solid blue;
+    border-radius:20%;
+    background-color: blue;
+    color:white;
+    font-weight:650;
+}
+.hero-section .left h1{
+    font-weight:850;
+    color: #222;
+    
+}
+.hero-section .left h1 span{
+    color:blue;
+    
+}
+.hero-section .left p{
+    color:#000;
+    line-height: 2;
+}
+.hero-section .left button{
+    border: 2px solid blue;
+    border-radius: 20%;
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    font-weight: 550;
+}
+.about-container{
+    width:100%;
+    padding: 20px 5%;
+    background-color: white;
+
+}
+.about-container .title{
+    width:100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.about-container .title h2{
+    font-size: 2em;
+}
+.about-container .information{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.about-container .information .left{
+   width: 50%;
+   height: 100%;
+   padding: 5px 10px;
+   text-align: justify;
+
+}
+.about-container .information .left p{
+    width: 100%;
+    height: 100%;
+    color: #333;
+    line-height: 2;
+    text-align: justify;
+}
+.about-container .information .right{
+    width: 50%;
+    height: 100%;
+    padding: 5px 10px;
+  
+
+}
+.about-container .information .right img{
+    width: 100%;
+    height: 100%;
+    border-radius: 3%;
+    object-fit: cover;
+    
+}
+.card-container{
+    width: 100%;
+    padding: 20px 5%;
+
+}
+.card-container .title{
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-container .title h2{
+    font-size: 2em;
+}
+.card-container .cards{
+    width: 100%;
+    height: 100%;
+    gap: 2.5em 1em;
+    flex-wrap: wrap;
+    display: flex;
+    
+}
+.card-container .cards .card{
+    width: 22%;
+    height: 700px;
+    background-color: white;
+    border: 2px solid #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all ease-in-out 350ms;
+    gap: 1.5em;
+}
+.card-container .cards .card:hover{
+    box-shadow: 10px 10px 5px #333;
+    transform:translateX(10px);
+}
+.card-container .cards .card img{
+    width: 100%;
+    height:100px;
+    object-fit: cover;
+}
+.card-container .cards .card p{
+    font-size: 13px;
+    padding: 0 4%;
+    color:#333;
+    line-height: 20px;
+    text-align: justify;
+}
+.footer-container{
+    width: 100%;
+    height: 100%;
+    padding: 25px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:1.5em;
+    background-color: #030000;
+}
+.footer-container .col-3{
+    width: 35%;
+    height: 100%;
+    color:white;
+}
+.footer-container .col-3 p{
+    line-height: 25px;
+    text-align: justify;
+}
+.footer-container .col-2{
+    width: 20%;
+    height: 100%;
+    color: white;
+}
+.footer-container .col-2 h3{
+    margin-bottom: 15px;
+}
+.footer-container .col-2 ul{
+    font-size: 1em;
+}
+.footer-container .col-2 ul li{
+    list-style: none;
+    margin-left: 10%;
+    display: flex;
+    align-content: start;
+    justify-content: start;
+}
+.footer-caption{
+    width: 100%;
+    height: 40px;
+    background-color: #fff;
+}
+.footer-caption h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 550;
+}
+@media screen and (max-width:550px){
+    .header i{
+        display: block;
+    }
+    .header .links{
+        display: none;
+    }
+    .hero-section{
+        flex-direction: column;
+    }
+    .hero-section .left{
+        width: 100%;
+    }
+    .hero-section .right{
+        width: 100%;
+    }
+    .hero-section .right img{
+        width: 100%;
+        height: 100%;
+    }
+    .about-container .information{
+        flex-direction: column;
+    }
+    .about-container .information .left{
+        width: 100%;
+    }
+    .about-container .information .right{
+        width: 100%;
+    }
+    .card-container .title h2{
+        font-size: 2em;
+    }
+    .card-container .cards{
+        flex-direction: row;
+    }
+    .card-container .cards .card{
+        width: 100%;
+    }
+    .footer-container{
+        height:auto;
+        width:45px;
+        justify-content: center;
+        align-items:center;}
+}
+    
